@@ -1,0 +1,4144 @@
+{
+  "sourceLanguage": "ru",
+  "strings": {
+    "cancel": {
+      "comment": "Отмена",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отмена"
+          }
+        }
+      }
+    },
+    "auth_or_divider": {
+      "comment": "Разделитель между способами входа",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "or"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "или"
+          }
+        }
+      }
+    },
+    "diary_add_event_title": {
+      "comment": "Журнал. Заголовок формы добавления",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New reminder"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Новое напоминание"
+          }
+        }
+      }
+    },
+    "diary_cancel_button": {
+      "comment": "Журнал. Кнопка отмены",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отмена"
+          }
+        }
+      }
+    },
+    "diary_category_medication": {
+      "comment": "Журнал. Категория прием лекарств",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medication"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Прием лекарств"
+          }
+        }
+      }
+    },
+    "diary_category_other": {
+      "comment": "Журнал. Категория иное",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Иное"
+          }
+        }
+      }
+    },
+    "diary_category_parasite": {
+      "comment": "Журнал. Категория обработка от паразитов",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parasite treatment"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обработка от паразитов"
+          }
+        }
+      }
+    },
+    "diary_category_vaccination": {
+      "comment": "Журнал. Категория прививки",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaccinations"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Прививки"
+          }
+        }
+      }
+    },
+    "diary_delete_event": {
+      "comment": "Журнал. Удалить событие",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить"
+          }
+        }
+      }
+    },
+    "diary_edit_event_title": {
+      "comment": "Журнал. Заголовок формы редактирования",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit reminder"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Редактировать напоминание"
+          }
+        }
+      }
+    },
+    "diary_empty": {
+      "comment": "Журнал. Пустое состояние",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No health records yet"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Записей пока нет"
+          }
+        }
+      }
+    },
+    "diary_empty_filtered": {
+      "comment": "Журнал. Нет записей по фильтрам",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No records match the selected filters"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нет записей по выбранным фильтрам"
+          }
+        }
+      }
+    },
+    "diary_event_category_title": {
+      "comment": "Журнал. Заголовок выбора типа события",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Event type"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тип события"
+          }
+        }
+      }
+    },
+    "diary_event_description_placeholder": {
+      "comment": "Журнал. Плейсхолдер описания",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add details about the reminder"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Добавьте подробности о напоминании"
+          }
+        }
+      }
+    },
+    "diary_event_description_title": {
+      "comment": "Журнал. Описание напоминания",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reminder description"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Описание напоминания"
+          }
+        }
+      }
+    },
+    "diary_event_name_placeholder": {
+      "comment": "Журнал. Плейсхолдер названия",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For example: Rabies vaccination"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Например: Прививка от бешенства"
+          }
+        }
+      }
+    },
+    "diary_event_name_title": {
+      "comment": "Журнал. Название напоминания",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reminder name"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Наименование напоминания"
+          }
+        }
+      }
+    },
+    "diary_event_pet_empty": {
+      "comment": "Журнал. Нет добавленных питомцев",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a pet on the main screen first"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сначала добавьте питомца на главном экране"
+          }
+        }
+      }
+    },
+    "diary_event_pet_title": {
+      "comment": "Журнал. Заголовок выбора питомца",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pet"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Питомец"
+          }
+        }
+      }
+    },
+    "diary_filter_all": {
+      "comment": "Журнал. Фильтр все категории",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Все"
+          }
+        }
+      }
+    },
+    "diary_filter_all_pets": {
+      "comment": "Журнал. Фильтр все питомцы",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All pets"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Все питомцы"
+          }
+        }
+      }
+    },
+    "diary_save_button": {
+      "comment": "Журнал. Кнопка сохранить",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сохранить"
+          }
+        }
+      }
+    },
+    "diary_section_recent": {
+      "comment": "Журнал. Заголовок секции записей",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recent entries"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Последние записи"
+          }
+        }
+      }
+    },
+    "diary_sort": {
+      "comment": "Журнал. Кнопка сортировки",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sort"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сортировать"
+          }
+        }
+      }
+    },
+    "diary_sort_newest": {
+      "comment": "Журнал. Сортировка сначала новые",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Newest first"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сначала новые"
+          }
+        }
+      }
+    },
+    "diary_sort_oldest": {
+      "comment": "Журнал. Сортировка сначала старые",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oldest first"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сначала старые"
+          }
+        }
+      }
+    },
+    "diary_status_completed": {
+      "comment": "Журнал. Статус выполнено",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completed"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выполнено"
+          }
+        }
+      }
+    },
+    "diary_status_overdue": {
+      "comment": "Журнал. Статус просрочено",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Overdue"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Просрочено"
+          }
+        }
+      }
+    },
+    "diary_status_planned": {
+      "comment": "Журнал. Статус запланировано",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scheduled"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Запланировано"
+          }
+        }
+      }
+    },
+    "diary_title": {
+      "comment": "Журнал. Заголовок экрана",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pet health journal"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Журнал здоровья питомца"
+          }
+        }
+      }
+    },
+    "email_placeholder": {
+      "comment": "Вход. Плейсхолдер почты",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "example@mail.com"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "example@mail.com"
+          }
+        }
+      }
+    },
+    "error_email_already_registered": {
+      "comment": "Регистрация. Почта уже зарегистрирована",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This email is already registered"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Этот email уже зарегистрирован"
+          }
+        }
+      }
+    },
+    "error_email_not_registered": {
+      "comment": "Вход. Email не зарегистрирован",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This email is not registered"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Этот email не зарегистрирован"
+          }
+        }
+      }
+    },
+    "error_google_email_missing": {
+      "comment": "Google Sign-In. Email не получен",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not get email from Google account"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось получить email из аккаунта Google"
+          }
+        }
+      }
+    },
+    "error_google_sign_in_failed": {
+      "comment": "Google Sign-In. Ошибка входа",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Google sign-in failed. Please try again"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось войти через Google. Попробуйте ещё раз"
+          }
+        }
+      }
+    },
+    "error_empty_email": {
+      "comment": "Вход. Регистрация. Пустая почта",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Please enter your email"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введите электронную почту"
+          }
+        }
+      }
+    },
+    "error_empty_name": {
+      "comment": "Регистрация. Пустое имя",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Please enter your name"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введите имя"
+          }
+        }
+      }
+    },
+    "error_empty_password": {
+      "comment": "Вход.  Регистрация. Пустой пароль",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Please enter your password"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введите пароль"
+          }
+        }
+      }
+    },
+    "error_empty_password_confirmation": {
+      "comment": "Регистрация. Пустое подтверждение пароля",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Please confirm your password"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Подтвердите пароль"
+          }
+        }
+      }
+    },
+    "error_invalid_credentials": {
+      "comment": "Вход. Неверная почта или пароль",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invalid email or password"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Неверная почта или пароль"
+          }
+        }
+      }
+    },
+    "error_invalid_email": {
+      "comment": "Регистрация. Некорректная почта",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter a valid email, for example: example@mail.com"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введите корректную почту, например: example@mail.com"
+          }
+        }
+      }
+    },
+    "error_invalid_password": {
+      "comment": "Регистрация. Пароль не соответствует требованиям",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Password must be at least 8 characters and include uppercase and lowercase letters, and at least one digit or special character"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пароль должен быть не короче 8 символов, содержать заглавные и строчные буквы, а также хотя бы одну цифру или спецсимвол"
+          }
+        }
+      }
+    },
+    "error_password_mismatch": {
+      "comment": "Регистрация. Пароли не совпадают",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passwords do not match"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пароли не совпадают"
+          }
+        }
+      }
+    },
+    "error_save_failed": {
+      "comment": "Регистрация. Ошибка сохранения в Keychain",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to save data. Please try again"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось сохранить данные. Попробуйте ещё раз"
+          }
+        }
+      }
+    },
+    "google_sign_in_button": {
+      "comment": "Кнопка входа через Google",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue with Google"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Войти через Google"
+          }
+        }
+      }
+    },
+    "gallery_all_photos_title": {
+      "comment": "Галерея. Заголовок секции с количеством фото",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ALL PHOTOS (%1$lld)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ВСЕ ФОТОГРАФИИ (%1$lld)"
+          }
+        }
+      }
+    },
+    "gallery_favorites": {
+      "comment": "Галерея. Кнопка избранное",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favorites"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Избранное"
+          }
+        }
+      }
+    },
+    "gallery_favorites_section_title": {
+      "comment": "Галерея. Заголовок секции избранных фото",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FAVORITES (%1$lld)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ИЗБРАННЫЕ (%1$lld)"
+          }
+        }
+      }
+    },
+    "gallery_favorites_title": {
+      "comment": "Галерея. Заголовок экрана избранного",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favorites"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Избранное"
+          }
+        }
+      }
+    },
+    "login_button": {
+      "comment": "Кнопка входа",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Login"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Войти"
+          }
+        }
+      }
+    },
+    "login_head": {
+      "comment": "Вход. Хидер",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entry"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вход"
+          }
+        }
+      }
+    },
+    "login_no_account": {
+      "comment": "Вход. Нет аккаунта?",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No account?"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нет аккаунта?"
+          }
+        }
+      }
+    },
+    "login_password_placeholder": {
+      "comment": "Вход. Плейсхолдер пароля",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter password"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введите пароль"
+          }
+        }
+      }
+    },
+    "login_register_email": {
+      "comment": "Вход. Регистрация. Почта",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Email"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Электронная почта"
+          }
+        }
+      }
+    },
+    "login_register_error_title": {
+      "comment": "Вход. Заголовок ошибки",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ошибка"
+          }
+        }
+      }
+    },
+    "login_register_password": {
+      "comment": "Вход. Регистрация. Пароль",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Password"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пароль"
+          }
+        }
+      }
+    },
+    "login_subtitle": {
+      "comment": "Вход. Подзаголовок",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In order to continue caring for the pet, log in"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Войдите, чтобы продолжить заботу о питомце"
+          }
+        }
+      }
+    },
+    "login_title": {
+      "comment": "Вход. Тайтл",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Welcome back!"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "С возвращением!"
+          }
+        }
+      }
+    },
+    "logout_alert_subtittle": {
+      "comment": "Выход из приложения. Подзаголовок алерта",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Are you sure you want to log out?"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вы уверены, что хотите выйти из аккаунта?"
+          }
+        }
+      }
+    },
+    "logout_alert_tittle": {
+      "comment": "Выход из приложения. Заголовок алерта",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log out"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выйти из приложения"
+          }
+        }
+      }
+    },
+    "logout_button": {
+      "comment": "Кнопка выйти из аккаунта",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log out"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выйти из аккаунта"
+          }
+        }
+      }
+    },
+    "main_add_another_pet": {
+      "comment": "Главная. Кнопка добавить питомца под карточками",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add pet"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Добавить питомца"
+          }
+        }
+      }
+    },
+    "main_add_pet_button": {
+      "comment": "Главная. Кнопка добавить питомца",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+   Add pet"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+   Добавить питомца"
+          }
+        }
+      }
+    },
+    "main_add_pet_subtitle": {
+      "comment": "Главная. Добавление питомца. Описание",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create a pet profile to receive important immunization and care reminders."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Создайте профиль любимца, чтобы получать важные напоминания о прививках и уходе."
+          }
+        }
+      }
+    },
+    "main_add_pet_title": {
+      "comment": "Главная. Добавление питомца. Заголовок",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "There are no pets in your possession yet"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "У вас пока нет питомцев"
+          }
+        }
+      }
+    },
+    "main_app_name_line1": {
+      "comment": "Главная. Название приложения, первая строка",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mission"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mission"
+          }
+        }
+      }
+    },
+    "main_app_name_line2": {
+      "comment": "Главная. Название приложения, вторая строка",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PAWssible"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PAWssible"
+          }
+        }
+      }
+    },
+    "main_description_label": {
+      "comment": "Главная. Общее описание старта использования",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ready to make your pet’s life long and happy? Let’s start."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Готовы сделать жизнь вашего питомца долгой и счастливой? Начнем с малого."
+          }
+        }
+      }
+    },
+    "main_diary_add_record": {
+      "comment": "Главная. Журнал прививок. Кнопка добавить",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+   Add record"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+   Добавить запись"
+          }
+        }
+      }
+    },
+    "main_diary_description": {
+      "comment": "Главная. Журнал прививок. Описание",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add records of vaccinations, parasite treatment, and medication to get a complete picture of your pet’s health."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Добавьте записи о прививках, обработке от паразитов, приеме лекарств, чтобы иметь полную картину о здоровье питомца."
+          }
+        }
+      }
+    },
+    "main_diary_subtitle": {
+      "comment": "Главная. Журнал прививок. Подзаголовок",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A pet's health story can be found here"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Здесь будет история здоровья питомца"
+          }
+        }
+      }
+    },
+    "main_diary_title": {
+      "comment": "Главная. Журнал питомца. Заголовок",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pet journal"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Журнал питомца"
+          }
+        }
+      }
+    },
+    "main_galery_subtitle": {
+      "comment": "Главная. Галерея. Подзаголовок",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save the best moments"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сохраните лучшие моменты"
+          }
+        }
+      }
+    },
+    "main_galery_title": {
+      "comment": "Главная. Галерея. Заголовок",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photo gallery"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фотогалерея"
+          }
+        }
+      }
+    },
+    "main_gallery_add_photo_button": {
+      "comment": "Главная. Галерея. Кнопка добавить фото",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+   Add photo"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+   Добавить фото"
+          }
+        }
+      }
+    },
+    "main_gallery_description": {
+      "comment": "Главная. Галерея. Описание",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upload photos of your pet to watch it grow and change."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Загружайте фотографии вашего питомца, чтобы следить за тем, как он растет и меняется."
+          }
+        }
+      }
+    },
+    "main_gallery_see_all": {
+      "comment": "Главная. Галерея. Смотреть все",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See all"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Смотреть все"
+          }
+        }
+      }
+    },
+    "main_greeting": {
+      "comment": "Главная. Приветствие с именем пользователя",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hello, %@!"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Привет, %@!"
+          }
+        }
+      }
+    },
+    "main_greeting_fallback": {
+      "comment": "Главная. Приветствие, если имя не задано",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hello!"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Привет!"
+          }
+        }
+      }
+    },
+    "main_notifications": {
+      "comment": "Главная. Уведомления текстовка",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "🔊   Enable notifications to avoid missing a vet visit or medication."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "🔊   Включите уведомления, чтобы не пропустить визит к ветеринару или прием лекарств."
+          }
+        }
+      }
+    },
+    "main_saved_pet_age_years": {
+      "comment": "Главная. Возраст питомца с единицей измерения",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ years"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ лет"
+          }
+        }
+      }
+    },
+    "main_saved_pet_breed_placeholder": {
+      "comment": "Главная. Заглушка породы, если не указана",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Breed not specified"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Порода не указана"
+          }
+        }
+      }
+    },
+    "main_upcoming_reminders_title": {
+      "comment": "Главная. Заголовок блока предстоящих напоминаний",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upcoming reminders"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Предстоящие напоминания"
+          }
+        }
+      }
+    },
+    "maps_clinic_aibivet_loshitsa_subtitle": {
+      "comment": "Карты. АйбиВЕТ (Лошица) (время работы и рейтинг, 2 строки)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daily 09:00–21:00\nRating 4.1"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ежедневно 09:00–21:00\nРейтинг 4.1"
+          }
+        }
+      }
+    },
+    "maps_clinic_aibivet_loshitsa_title": {
+      "comment": "Карты. Ветклиника АйбиВЕТ (Лошица) (название)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AibiVET (Loshitsa)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "АйбиВЕТ (Лошица)"
+          }
+        }
+      }
+    },
+    "maps_clinic_bazylevsky_247_subtitle": {
+      "comment": "Карты. Ветцентр доктора Базылевского (время работы и рейтинг, 2 строки)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "24/7\nRating 4.5"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Круглосуточно\nРейтинг 4.5"
+          }
+        }
+      }
+    },
+    "maps_clinic_bazylevsky_247_title": {
+      "comment": "Карты. Ветцентр доктора Базылевского (Минск 24/7) (название)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bazylevsky Vet Center (Minsk 24/7)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ветцентр доктора Базылевского (Минск 24/7)"
+          }
+        }
+      }
+    },
+    "maps_clinic_dailapu_subtitle": {
+      "comment": "Карты. Дай Лапу (время работы и рейтинг, 2 строки)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daily until 21:00\nRating 4.3"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ежедневно до 21:00\nРейтинг 4.3"
+          }
+        }
+      }
+    },
+    "maps_clinic_dailapu_title": {
+      "comment": "Карты. Ветклиника Дай Лапу (название)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dai Lapu"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дай Лапу"
+          }
+        }
+      }
+    },
+    "maps_clinic_doctorvet_skripnikova_subtitle": {
+      "comment": "Карты. Доктор Вет (время работы и рейтинг, 2 строки)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "24/7\nRating 3.9"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Круглосуточно\nРейтинг 3.9"
+          }
+        }
+      }
+    },
+    "maps_clinic_doctorvet_skripnikova_title": {
+      "comment": "Карты. Доктор Вет (Скрипникова, 39) (название)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doctor Vet (Skripnikova 39)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Доктор Вет (Скрипникова, 39)"
+          }
+        }
+      }
+    },
+    "maps_clinic_glavnoehvost_subtitle": {
+      "comment": "Карты. Главное Хвост (время работы и рейтинг, 2 строки)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daily 09:00–21:00\nRating 4.9"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Без выходных 09:00–21:00\nРейтинг 4.9"
+          }
+        }
+      }
+    },
+    "maps_clinic_glavnoehvost_title": {
+      "comment": "Карты. Ветклиника Главное Хвост (название)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glavnoe Hvost"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Главное Хвост"
+          }
+        }
+      }
+    },
+    "maps_clinic_minina_plus_subtitle": {
+      "comment": "Карты. Минина Плюс (время работы и рейтинг, 2 строки)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daily until 22:00\nRating 5.0"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ежедневно до 22:00\nРейтинг 5.0"
+          }
+        }
+      }
+    },
+    "maps_clinic_minina_plus_title": {
+      "comment": "Карты. Ветклиника Минина Плюс (название)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minina Plus"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Минина Плюс"
+          }
+        }
+      }
+    },
+    "maps_clinic_neovetplus_subtitle": {
+      "comment": "Карты. Неовет Плюс (время работы и рейтинг, 2 строки)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daily 08:00–22:00\nRating 4.5"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ежедневно 08:00–22:00\nРейтинг 4.5"
+          }
+        }
+      }
+    },
+    "maps_clinic_neovetplus_title": {
+      "comment": "Карты. Ветклиника Неовет Плюс (название)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neovet Plus"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Неовет Плюс"
+          }
+        }
+      }
+    },
+    "maps_clinic_ninelives_subtitle": {
+      "comment": "Карты. Девять жизней (время работы и рейтинг, 2 строки)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "24/7\nRating 3.8"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Круглосуточно\nРейтинг 3.8"
+          }
+        }
+      }
+    },
+    "maps_clinic_ninelives_title": {
+      "comment": "Карты. Ветклиника Девять жизней (название)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nine Lives"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Девять жизней"
+          }
+        }
+      }
+    },
+    "maps_clinic_petshealth_subtitle": {
+      "comment": "Карты. Pet's Health (время работы и рейтинг, 2 строки)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mon–Sat 12:00–20:00, Sun — closed\nRating 4.8"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пн–Сб 12:00–20:00, Вс — выходной\nРейтинг 4.8"
+          }
+        }
+      }
+    },
+    "maps_clinic_petshealth_title": {
+      "comment": "Карты. Ветклиника Pet's Health (название)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pet's Health"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pet's Health"
+          }
+        }
+      }
+    },
+    "maps_clinic_sas_subtitle": {
+      "comment": "Карты. SAS Animal Service (время работы и рейтинг, 2 строки)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daily 09:00–21:00 (Wed 11:00–21:00)\nRating 5.0"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ежедневно 09:00–21:00 (ср 11:00–21:00)\nРейтинг 5.0"
+          }
+        }
+      }
+    },
+    "maps_clinic_sas_title": {
+      "comment": "Карты. Ветклиника SAS Animal Service (название)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SAS Animal Service"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "САС Энимал Сервис"
+          }
+        }
+      }
+    },
+    "maps_clinic_strelka_vostok_subtitle": {
+      "comment": "Карты. Стрелка Восток (время работы и рейтинг, 2 строки)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daily until 21:00\nRating 4.8"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ежедневно до 21:00\nРейтинг 4.8"
+          }
+        }
+      }
+    },
+    "maps_clinic_strelka_vostok_title": {
+      "comment": "Карты. Ветклиника Стрелка Восток (название)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strelka East"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Стрелка Восток"
+          }
+        }
+      }
+    },
+    "maps_clinic_strelka_zapad_subtitle": {
+      "comment": "Карты. Стрелка Запад (время работы и рейтинг, 2 строки)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daily until 20:00\nRating 4.3"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ежедневно до 20:00\nРейтинг 4.3"
+          }
+        }
+      }
+    },
+    "maps_clinic_strelka_zapad_title": {
+      "comment": "Карты. Ветклиника Стрелка Запад (название)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strelka West"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Стрелка Запад"
+          }
+        }
+      }
+    },
+    "maps_clinic_vetcity_subtitle": {
+      "comment": "Карты. Вет Сити (время работы и рейтинг, 2 строки)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daily until 22:00\nRating 4.2"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ежедневно до 22:00\nРейтинг 4.2"
+          }
+        }
+      }
+    },
+    "maps_clinic_vetcity_title": {
+      "comment": "Карты. Ветклиника Вет Сити (название)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vet City"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вет Сити"
+          }
+        }
+      }
+    },
+    "maps_clinic_vetspektr_subtitle": {
+      "comment": "Карты. ВетСпектр (время работы и рейтинг, 2 строки)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "24/7\nRating 4.3"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Круглосуточно\nРейтинг 4.3"
+          }
+        }
+      }
+    },
+    "maps_clinic_vetspektr_title": {
+      "comment": "Карты. Ветклиника ВетСпектр (название)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VetSpektr"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ВетСпектр"
+          }
+        }
+      }
+    },
+    "maps_map_type_hybrid": {
+      "comment": "Карты. Тип карты — гибрид (hybrid)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hybrid"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Гибрид"
+          }
+        }
+      }
+    },
+    "maps_map_type_satellite": {
+      "comment": "Карты. Тип карты — спутник (satellite)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satellite"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Спутник"
+          }
+        }
+      }
+    },
+    "maps_map_type_standard": {
+      "comment": "Карты. Тип карты — схема (standard)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standard"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Схема"
+          }
+        }
+      }
+    },
+    "maps_rating_filter_all": {
+      "comment": "Карты. Фильтр — показать все клиники",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Все"
+          }
+        }
+      }
+    },
+    "maps_rating_filter_high": {
+      "comment": "Карты. Фильтр клиник с рейтингом 4.5 и выше",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Above 4.5."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выше 4.5."
+          }
+        }
+      }
+    },
+    "maps_rating_filter_low": {
+      "comment": "Карты. Фильтр клиник с рейтингом ниже 4",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Below 4"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ниже 4"
+          }
+        }
+      }
+    },
+    "maps_rating_filter_medium": {
+      "comment": "Карты. Фильтр клиник с рейтингом от 4 до 5",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "from 4 to 4.5"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "от 4 до 4.5"
+          }
+        }
+      }
+    },
+    "maps_rating_filter_title": {
+      "comment": "Карты. Заголовок фильтра клиник по рейтингу",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select clinics with rating:"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выбрать клиники с рейтингом:"
+          }
+        }
+      }
+    },
+    "maps_zoom_in": {
+      "comment": "Карты. Кнопка приближения",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "🔍 Zoom in"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "🔍 Приблизить"
+          }
+        }
+      }
+    },
+    "maps_zoom_out": {
+      "comment": "Карты. Кнопка отдаления",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "🔍 Zoom out"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "🔎 Отдалить"
+          }
+        }
+      }
+    },
+    "notification_event_at_start": {
+      "comment": "Уведомление. В момент начала события. %1$@ — время, %2$@ — событие",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Starting now at %1$@: %2$@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сейчас в %1$@: %2$@"
+          }
+        }
+      }
+    },
+    "notification_event_title": {
+      "comment": "Уведомление. Заголовок предстоящего события",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upcoming event"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Предстоящее событие"
+          }
+        }
+      }
+    },
+    "notification_event_with_pet": {
+      "comment": "Уведомление. Событие с питомцем. %1$@ — питомец, %2$@ — название",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%2$@ (%1$@)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%2$@ (%1$@)"
+          }
+        }
+      }
+    },
+    "notification_history_clear": {
+      "comment": "Экран истории уведомлений. Кнопка очистить",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Очистить"
+          }
+        }
+      }
+    },
+    "notification_history_clear_confirm": {
+      "comment": "Экран истории уведомлений. Подтверждение очистки",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Очистить"
+          }
+        }
+      }
+    },
+    "notification_history_clear_message": {
+      "comment": "Экран истории уведомлений. Сообщение подтверждения очистки",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All saved notifications will be removed from the app."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Все сохранённые уведомления будут удалены из приложения."
+          }
+        }
+      }
+    },
+    "notification_history_clear_title": {
+      "comment": "Экран истории уведомлений. Заголовок подтверждения очистки",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear history?"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Очистить историю?"
+          }
+        }
+      }
+    },
+    "notification_history_empty": {
+      "comment": "Экран истории уведомлений. Пустое состояние",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No notifications yet"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Уведомлений пока нет"
+          }
+        }
+      }
+    },
+    "notification_history_title": {
+      "comment": "Экран истории уведомлений. Заголовок",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notification history"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "История уведомлений"
+          }
+        }
+      }
+    },
+    "notification_message1": {
+      "comment": "Уведомление. Советы и новости. Текст 1",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A dog’s nose print is as unique as a human’s fingerprint. It can be used for identification."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отпечаток носа у собаки уникален, как отпечаток пальца у человека. Его можно использовать для идентификации."
+          }
+        }
+      }
+    },
+    "notification_message2": {
+      "comment": "Уведомление. Советы и новости. Текст 2",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cats spend about 70% of their lives sleeping. A 9-year-old cat has been awake for only 3 years of its life."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кошки спят примерно 70% своей жизни. 9-летний кот бодрствовал всего 3 года из своей жизни."
+          }
+        }
+      }
+    },
+    "notification_message3": {
+      "comment": "Уведомление. Советы и новости. Текст 3",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dogs don’t sweat through their skin like humans. The only places they have sweat glands are in their paw pads."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Собаки не потеют через кожу, как люди. Единственные места, где у них есть потовые железы — это подушечки лап."
+          }
+        }
+      }
+    },
+    "notification_message4": {
+      "comment": "Уведомление. Советы и новости. Текст 4",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cats have a unique “righting reflex” that allows them to land on their feet. However, this doesn’t mean they can’t get injured from short falls."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "У кошек уникальная «рефлекс выпрямления», позволяющий им приземляться на лапы. Однако это не значит, что они не получают травм с малой высоты."
+          }
+        }
+      }
+    },
+    "notification_message5": {
+      "comment": "Уведомление. Советы и новости. Текст 5",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Over thousands of years of domestication, dogs developed a special muscle around their eyes to make the “puppy dog eyes” expression that melts humans’ hearts. Wolves don’t have this muscle."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "За тысячи лет одомашнивания у собак развилась специальная мышца вокруг глаз, чтобы делать «жалобный» взгляд, который умиляет людей. У волков этой мышцы нет."
+          }
+        }
+      }
+    },
+    "notification_message6": {
+      "comment": "Уведомление. Советы и новости. Текст 6",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cats are the only mammals that cannot taste sweetness. However, they can taste water (something humans cannot do) thanks to special receptors."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кошки — единственные млекопитающие, которые не чувствуют сладкий вкус. При этом они умеют чувствовать воду вкусовыми рецепторами (то, чего не могут люди)."
+          }
+        }
+      }
+    },
+    "notification_message7": {
+      "comment": "Уведомление. Советы и новости. Текст 7",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The cheetah is the fastest land animal (up to 75 mph), but among dogs, the Greyhound can reach speeds of up to 45 mph. For comparison, a domestic cat can only sprint up to 30 mph over short distances."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Гепард — самый быстрый наземный животное (до 120 км/ч), но в мире собак грейхаунд может развивать скорость до 70 км/ч. Для сравнения: домашняя кошка разгоняется всего до 48 км/ч, но на короткие дистанции."
+          }
+        }
+      }
+    },
+    "notification_permission_denied_message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow notifications in Settings to receive daily pet care reminders."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрешите уведомления в настройках устройства, чтобы получать ежедневные напоминания."
+          }
+        }
+      }
+    },
+    "notification_permission_denied_title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notifications are disabled"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Уведомления отключены"
+          }
+        }
+      }
+    },
+    "notification_title": {
+      "comment": "Уведомление (интересный факт). Заголовок",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Interesting fact"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Интересный факт"
+          }
+        }
+      }
+    },
+    "onboarding_first_subtitle": {
+      "comment": "Экран онбординга. Подзаголовок 1. Общее",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your assistant is looking after your favorite pet. All important data is always at hand."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ваш помощник в уходе за любимым питомцем. Все важные данные всегда под рукой."
+          }
+        }
+      }
+    },
+    "onboarding_first_title": {
+      "comment": "Наименование приложения",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mission\nPAWssible"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mission\nPAWssible"
+          }
+        }
+      }
+    },
+    "onboarding_second_subtitle": {
+      "comment": "Экран онбординга. Подзаголовок 1. Журнал",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep track of your pet's vaccinations, medication, and health notes."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отслеживайте вакцинацию, прием лекарств и оставляйте заметки о состоянии здоровья питомца."
+          }
+        }
+      }
+    },
+    "onboarding_second_title": {
+      "comment": "Экран онбординга. Заголовок 2. Журнал",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep a pet health journal with you at all times."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Журнал здоровья питомца всегда под рукой"
+          }
+        }
+      }
+    },
+    "onboarding_third_subtitle": {
+      "comment": "Экран онбординга. Заголовок 2. Карты",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Locate the most reputable clinics nearby and receive important health reminders for your pet."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Находите лучшие клиники поблизости и получайте важные напоминания о здоровье вашего питомца."
+          }
+        }
+      }
+    },
+    "onboarding_third_title": {
+      "comment": "Экран онбординга. Заголовок 3. Карты",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Care is always there"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Забота всегда рядом"
+          }
+        }
+      }
+    },
+    "open_settings": {
+      "comment": "Настройки",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Настройки"
+          }
+        }
+      }
+    },
+    "pet_animal_type_bird": {
+      "comment": "Профиль питомца. Вид — птица",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bird"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Птица"
+          }
+        }
+      }
+    },
+    "pet_animal_type_cat": {
+      "comment": "Профиль питомца. Вид — кошка",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cat"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кот"
+          }
+        }
+      }
+    },
+    "pet_animal_type_dog": {
+      "comment": "Профиль питомца. Вид — собака",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dog"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Собака"
+          }
+        }
+      }
+    },
+    "pet_animal_type_ferret": {
+      "comment": "Профиль питомца. Вид — хорёк",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ferret"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Хорёк"
+          }
+        }
+      }
+    },
+    "pet_animal_type_fish": {
+      "comment": "Профиль питомца. Вид — рыбка",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fish"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Рыбка"
+          }
+        }
+      }
+    },
+    "pet_animal_type_guinea_pig": {
+      "comment": "Профиль питомца. Вид — морская свинка",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guinea pig"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Морская свинка"
+          }
+        }
+      }
+    },
+    "pet_animal_type_hamster": {
+      "comment": "Профиль питомца. Вид — хомяк",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hamster"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Хомяк"
+          }
+        }
+      }
+    },
+    "pet_animal_type_other": {
+      "comment": "Профиль питомца. Вид — другое",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Другое"
+          }
+        }
+      }
+    },
+    "pet_animal_type_parrot": {
+      "comment": "Профиль питомца. Вид — попугай",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parrot"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Попугай"
+          }
+        }
+      }
+    },
+    "pet_animal_type_rabbit": {
+      "comment": "Профиль питомца. Вид — кролик",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rabbit"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кролик"
+          }
+        }
+      }
+    },
+    "pet_animal_type_turtle": {
+      "comment": "Профиль питомца. Вид — черепаха",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turtle"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Черепаха"
+          }
+        }
+      }
+    },
+    "pet_profile_delete_button": {
+      "comment": "Профиль питомца. Кнопка удаления карточки",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete pet card"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить карточку питомца"
+          }
+        }
+      }
+    },
+    "pet_profile_delete_confirm_message": {
+      "comment": "Профиль питомца. Сообщение подтверждения удаления",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The pet card will be deleted permanently."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Карточка питомца будет удалена навсегда"
+          }
+        }
+      }
+    },
+    "pet_profile_delete_confirm_title": {
+      "comment": "Профиль питомца. Заголовок подтверждения удаления",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete pet card?"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить карточку питомца?"
+          }
+        }
+      }
+    },
+    "pet_profile_edit_age_title": {
+      "comment": "Профиль питомца. Заголовок алерта редактирования возраста",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Age (years)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Возраст (лет)"
+          }
+        }
+      }
+    },
+    "pet_profile_edit_animalType_title": {
+      "comment": "Профиль питомца. Заголовок алерта редактирования вида животного",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type of animal"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вид животного"
+          }
+        }
+      }
+    },
+    "pet_profile_edit_breed_title": {
+      "comment": "Профиль питомца. Заголовок алерта редактирования породы",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Breed"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Порода"
+          }
+        }
+      }
+    },
+    "pet_profile_edit_chipNumber_title": {
+      "comment": "Профиль питомца. Заголовок алерта редактирования номера чипа",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chip number"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Номер чипа"
+          }
+        }
+      }
+    },
+    "pet_profile_edit_colour_title": {
+      "comment": "Профиль питомца. Заголовок алерта редактирования окраса",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colour"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Окрас"
+          }
+        }
+      }
+    },
+    "pet_profile_edit_comment_title": {
+      "comment": "Профиль питомца. Заголовок алерта редактирования доп. информации",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Additional info"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дополнительная информация"
+          }
+        }
+      }
+    },
+    "pet_profile_edit_gender_title": {
+      "comment": "Профиль питомца. Заголовок алерта редактирования пола",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gender"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пол"
+          }
+        }
+      }
+    },
+    "pet_profile_edit_name_title": {
+      "comment": "Профиль питомца. Заголовок алерта редактирования клички",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pet name"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кличка"
+          }
+        }
+      }
+    },
+    "pet_profile_edit_weight_title": {
+      "comment": "Профиль питомца. Заголовок алерта редактирования веса",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weight (kg)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вес (кг)"
+          }
+        }
+      }
+    },
+    "pet_profile_gender_female": {
+      "comment": "Профиль питомца. Пол — женский",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Female"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Женский"
+          }
+        }
+      }
+    },
+    "pet_profile_gender_male": {
+      "comment": "Профиль питомца. Пол — мужской",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Male"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мужской"
+          }
+        }
+      }
+    },
+    "pet_profile_photo_title": {
+      "comment": "Профиль питомца. Подпись блока фото",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pet photo"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фото питомца"
+          }
+        }
+      }
+    },
+    "pet_profile_row_age": {
+      "comment": "Профиль питомца. Возраст",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Age (years)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Возраст (лет)"
+          }
+        }
+      }
+    },
+    "pet_profile_row_animalType": {
+      "comment": "Профиль питомца. Вид животного",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type of animal"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вид животного"
+          }
+        }
+      }
+    },
+    "pet_profile_row_breed": {
+      "comment": " Профиль питомца. Порода",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Breed"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Порода"
+          }
+        }
+      }
+    },
+    "pet_profile_row_chipNumber": {
+      "comment": "Профиль питомца. Номер чипа",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chip number"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Номер чипа"
+          }
+        }
+      }
+    },
+    "pet_profile_row_colour": {
+      "comment": "Профиль питомца. Окрас",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colour"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Окрас"
+          }
+        }
+      }
+    },
+    "pet_profile_row_comment": {
+      "comment": "Профиль питомца. Доп. инфо",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Additional info"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дополнительная информация"
+          }
+        }
+      }
+    },
+    "pet_profile_row_gender": {
+      "comment": "Профиль питомца. Пол",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gender"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пол"
+          }
+        }
+      }
+    },
+    "pet_profile_row_name": {
+      "comment": "Профиль питомца. Кличка",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кличка "
+          }
+        }
+      }
+    },
+    "pet_profile_row_weight": {
+      "comment": "Профиль питомца. Вес",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weight (kg)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вес (кг)"
+          }
+        }
+      }
+    },
+    "pet_profile_save_button": {
+      "comment": "Профиль питомца. Кнопка сохранения",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save pet"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сохранить питомца"
+          }
+        }
+      }
+    },
+    "pet_profile_save_required_fields_message": {
+      "comment": "Профиль питомца. Сообщение алерта — не заполнены обязательные поля",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To save the pet profile, fill in the name, animal type, and gender."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для сохранения профиля укажите кличку, вид животного и пол."
+          }
+        }
+      }
+    },
+    "pet_profile_save_required_fields_title": {
+      "comment": "Профиль питомца. Заголовок алерта — не заполнены обязательные поля",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Required fields"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Заполните обязательные поля"
+          }
+        }
+      }
+    },
+    "pet_profile_subtitle": {
+      "comment": "Профиль питомца. Подзалоговок",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informative details about your animal"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Основная информация о вашем питомце"
+          }
+        }
+      }
+    },
+    "pet_profile_title": {
+      "comment": "Профиль питомца. Заголовок",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pet profile"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Профиль питомца"
+          }
+        }
+      }
+    },
+    "profile_alert_ok": {
+      "comment": "Профиль. Кнопка ОК в алерте редактирования",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ОК"
+          }
+        }
+      }
+    },
+    "profile_app_theme_section": {
+      "comment": "Профиль. Заголовок блока темы приложения",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App theme"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тема приложения"
+          }
+        }
+      }
+    },
+    "profile_avatar_camera": {
+      "comment": "Профиль. Загрузка аватара — камера",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Camera"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Камера"
+          }
+        }
+      }
+    },
+    "profile_avatar_gallery": {
+      "comment": "Профиль. Загрузка аватара — галерея",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photo gallery"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Галерея"
+          }
+        }
+      }
+    },
+    "profile_avatar_permission_denied_message": {
+      "comment": "Профиль. Нет доступа к камере или галерее",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow access to %@ in Settings to use this feature."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрешите доступ к %@ в настройках устройства, чтобы использовать эту функцию."
+          }
+        }
+      }
+    },
+    "profile_avatar_permission_denied_title": {
+      "comment": "Профиль. Доступ запрещён",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permission denied"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Доступ запрещён"
+          }
+        }
+      }
+    },
+    "profile_avatar_source_message": {
+      "comment": "Профиль. Подсказка выбора источника фото",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where do you want to upload the photo from?"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Откуда вы хотите загрузить фото?"
+          }
+        }
+      }
+    },
+    "profile_avatar_source_title": {
+      "comment": "Профиль. Заголовок выбора источника фото",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose image source"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выберите источник"
+          }
+        }
+      }
+    },
+    "profile_dark_theme_subtitle": {
+      "comment": "Профиль. Подзаголовок тёмной темы",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dark interface appearance"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Темное оформление интерфейса"
+          }
+        }
+      }
+    },
+    "profile_dark_theme_title": {
+      "comment": "Профиль. Тёмная тема",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dark theme"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Темная тема"
+          }
+        }
+      }
+    },
+    "profile_edit_address_title": {
+      "comment": "Профиль. Заголовок алерта редактирования адреса",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Residential address"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Адрес проживания"
+          }
+        }
+      }
+    },
+    "profile_edit_phone_title": {
+      "comment": "Профиль. Заголовок алерта редактирования телефона",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phone number"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Телефон"
+          }
+        }
+      }
+    },
+    "profile_notif_meds_subtitle": {
+      "comment": "Профиль. Подзаголовок напоминаний о препаратах",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reminders on schedule"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Напоминания по графику"
+          }
+        }
+      }
+    },
+    "profile_notif_meds_title": {
+      "comment": "Профиль. Уведомления о приёме препаратов",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scheduled events"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Предстоящие события"
+          }
+        }
+      }
+    },
+    "profile_notif_news_subtitle": {
+      "comment": "Профиль. Подзаголовок советов и новостей",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Useful articles about pets"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Интересные факты и новости о питомцах"
+          }
+        }
+      }
+    },
+    "profile_notif_news_title": {
+      "comment": "Профиль. Уведомления советов и новостей",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tips and news"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Советы и новости"
+          }
+        }
+      }
+    },
+    "profile_notification_history_subtitle": {
+      "comment": "Профиль. Подзаголовок истории уведомлений",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View received reminders and alerts"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Просмотр полученных напоминаний"
+          }
+        }
+      }
+    },
+    "profile_notification_history_title": {
+      "comment": "Профиль. История уведомлений",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notification history"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "История уведомлений"
+          }
+        }
+      }
+    },
+    "profile_notifications_section": {
+      "comment": "Профиль. Заголовок блока уведомлений",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notifications"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Уведомления"
+          }
+        }
+      }
+    },
+    "profile_row_address": {
+      "comment": "Профиль. Подпись строки адреса",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Residential address"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Адрес проживания"
+          }
+        }
+      }
+    },
+    "profile_row_email": {
+      "comment": "Профиль. Подпись строки email",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Email"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Email"
+          }
+        }
+      }
+    },
+    "profile_row_phone": {
+      "comment": "Профиль. Подпись строки телефона",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phone"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Телефон"
+          }
+        }
+      }
+    },
+    "profile_subtitle": {
+      "comment": "Профиль. Подзалоговок/описание",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your personal information and settings"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ваши контактные данные и настройки"
+          }
+        }
+      }
+    },
+    "profile_title": {
+      "comment": "Профиль. Заголовок",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Owner profile"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Профиль владельца"
+          }
+        }
+      }
+    },
+    "register_button": {
+      "comment": "Кнопка регистрации",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Register"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зарегистрироваться"
+          }
+        }
+      }
+    },
+    "register_has_account": {
+      "comment": "Регистрация. Уже есть аккаунт?",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Already have an account?"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Уже есть аккаунт?"
+          }
+        }
+      }
+    },
+    "register_head": {
+      "comment": "Регистрация. Хидер",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registration"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Регистрация"
+          }
+        }
+      }
+    },
+    "register_name_label": {
+      "comment": "Регистрация. Подпись поля имени",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Имя"
+          }
+        }
+      }
+    },
+    "register_name_placeholder": {
+      "comment": "Регистрация. Плейсхолдер имени",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your name"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ваше имя"
+          }
+        }
+      }
+    },
+    "register_password_confirmation": {
+      "comment": "Регистрация. Повтор пароля",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Re-enter the password"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Повторите пароль"
+          }
+        }
+      }
+    },
+    "register_password_confirmation_placeholder": {
+      "comment": "Регистрация. Плейсхолдер повтора пароля",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Re-enter the password"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введите пароль еще раз"
+          }
+        }
+      }
+    },
+    "register_password_placeholder": {
+      "comment": "Регистрация. Плейсхолдер пароля",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "At least 8 characters"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Минимум 8 символов"
+          }
+        }
+      }
+    },
+    "register_password_rules": {
+      "comment": "Регистрация. Требования к количеству символов пароля",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "- At least 8 characters \n- Capital and lowercase \n- At least one digit or symbol"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "- Не менее 8 символов \n- Заглавные и строчные буквы \n- Хотя бы одна цифра или спецсимвол"
+          }
+        }
+      }
+    },
+    "register_password_rules_title": {
+      "comment": "Регистрация. Требования к паролю (заголовок)",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "✅ PASSWORD REQUIREMENTS"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "✅ ТРЕБОВАНИЯ К ПАРОЛЮ"
+          }
+        }
+      }
+    },
+    "register_subtitle": {
+      "comment": "Регистрация. Подзаголовок",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start taking care of your pet today"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Начните заботиться о своем питомце сегодня"
+          }
+        }
+      }
+    },
+    "register_terms_confirmation": {
+      "comment": "Регистрация. Условия использования",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You have agreed to our Terms of Use and Privacy Policy by clicking ‘Register’."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нажимая «Зарегистрироваться», вы соглашаетесь с нашими Условиями использования и Политикой конфиденциальности."
+          }
+        }
+      }
+    },
+    "register_title": {
+      "comment": "Регистрация. Заголовок",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create account"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Создать аккаунт"
+          }
+        }
+      }
+    },
+    "tabbar_diary": {
+      "comment": "Таббар. Журнал",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Journal"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Журнал"
+          }
+        }
+      }
+    },
+    "tabbar_main": {
+      "comment": "Таббар. Главная",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Main"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Главная"
+          }
+        }
+      }
+    },
+    "tabbar_maps": {
+      "comment": "Таббар. Карты",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maps"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Карты"
+          }
+        }
+      }
+    },
+    "tabbar_photogallery": {
+      "comment": "Таббар. Фотогалерея",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gallery"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Галерея"
+          }
+        }
+      }
+    },
+    "tabbar_profile": {
+      "comment": "Таббар. Профиль",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profile"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Профиль"
+          }
+        }
+      }
+    },
+    "yes_logout": {
+      "comment": "Да, выйти",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yes, log out"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Да, выйти"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.1"
+}
